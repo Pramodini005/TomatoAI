@@ -1,0 +1,33 @@
+{
+    "Pepper__bell___Bacterial_spot": {
+        "precision": 0.9083969465648855,
+        "recall": 0.85,
+        "f1-score": 0.8782287822878229,
+        "support": 140.0
+    },
+    "Pepper__bell___healthy": {
+        "precision": 0.9145299145299145,
+        "recall": 0.9727272727272728,
+        "f1-score": 0.9427312775330396,
+        "support": 220.0
+    },
+    "Potato___Early_blight": {
+        "precision": 0.9803921568627451,
+        "recall": 0.8928571428571429,
+        "f1-score": 0.9345794392523364,
+        "support": 56.0
+    },
+    "accuracy": 0.9206730769230769,
+    "macro avg": {
+        "precision": 0.9344396726525149,
+        "recall": 0.9051948051948052,
+        "f1-score": 0.918513166357733,
+        "support": 416.0
+    },
+    "weighted avg": {
+        "precision": 0.9213320060095646,
+        "recall": 0.9206730769230769,
+        "f1-score": 0.9199263441723432,
+        "support": 416.0
+    }
+}

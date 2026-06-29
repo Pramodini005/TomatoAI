@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "predict": "Predict",
+    "dashboard": "Dashboard",
+    "history": "History",
+    "model": "Model",
+    "admin": "Admin",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "landing": {
+    "hero_title": "AI-Powered Tomato Leaf Disease Detection",
+    "hero_subtitle": "Protect your crop with cutting-edge Artificial Neural Networks.",
+    "cta": "Analyze a leaf",
+    "features": "Our Features",
+    "feature_1": "Instant Analysis",
+    "feature_2": "High Accuracy",
+    "feature_3": "Detailed Reports"
+  },
+  "predict": {
+    "title": "Leaf Analysis Studio",
+    "subtitle": "Upload a clear picture of a tomato leaf for instant disease detection.",
+    "drag_drop": "Drag & drop an image here, or click to select",
+    "predict_btn": "Run Analysis",
+    "analyzing": "Analyzing with ANN...",
+    "results": "Prediction Results",
+    "confidence": "Confidence",
+    "severity": "Severity",
+    "health_score": "Plant Health Score",
+    "advisory": "Farmer Advisory",
+    "awaiting": "Awaiting Image",
+    "awaiting_desc": "Upload a leaf image and click Run Analysis to see the results here.",
+    "condition": "Condition"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "total_predictions": "Total Predictions",
+    "diseases_found": "Diseases Found",
+    "healthy_plants": "Healthy Plants",
+    "avg_confidence": "Avg Confidence",
+    "trend": "Predictions Trend",
+    "distribution": "Disease Distribution"
+  },
+  "auth": {
+    "sign_in": "Sign in to your account",
+    "create_account": "Create a new account",
+    "or": "Or",
+    "start_trial": "start your 14-day free trial",
+    "sign_in_existing": "sign in to your existing account",
+    "full_name": "Full Name",
+    "email": "Email address",
+    "password": "Password",
+    "remember_me": "Remember me",
+    "forgot_password": "Forgot your password?",
+    "sign_in_btn": "Sign in",
+    "create_btn": "Create account"
+  }
+}
